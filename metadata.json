@@ -1,0 +1,5 @@
+{
+  "name": "Chronicle Blog",
+  "description": "A modern, full-featured blog platform with secure authentication and real-time data persistence.",
+  "requestFramePermissions": []
+}
